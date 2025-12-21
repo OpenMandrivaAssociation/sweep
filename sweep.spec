@@ -10,6 +10,7 @@ Source0:	http://prdownloads.sourceforge.net/sweep/%{name}-%{version}.tar.gz
 Source1:	cs.po
 Patch0:		sweep-0.9.3-add-cs-po.patch
 Patch1:		sweep-0.9.3-multithread.patch
+BuildRequires:	make
 BuildRequires:	desktop-file-utils
 BuildRequires:	librsvg
 BuildRequires:	libtool
